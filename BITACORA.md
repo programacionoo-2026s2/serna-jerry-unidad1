@@ -116,3 +116,6 @@ Comprendí cómo funcionan las funciones variádicas y los resultados con nombre
 
 **Pruebas:**
 Las tres líneas de salida coinciden con los resultados esperados.
+
+## 04-taller2 - Validación de argumentos
+Implementé la validación de argumentos con os.Args y el código de salida 2.
