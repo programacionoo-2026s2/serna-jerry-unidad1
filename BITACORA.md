@@ -119,3 +119,6 @@ Las tres líneas de salida coinciden con los resultados esperados.
 
 ## 04-taller2 - Validación de argumentos
 Implementé la validación de argumentos con os.Args y el código de salida 2.
+
+## 04-taller2 - Calculadora completa
+Aprendí a convertir argumentos con strconv.ParseFloat, seleccionar operaciones mediante switch y controlar errores con códigos de salida. Las ocho pruebas fueron exitosas.

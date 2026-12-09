@@ -45,3 +45,5 @@ En preparación.
 El taller 05-taller1 incluye el cálculo de estadísticas, el uso de funciones variádicas, slices y manejo de errores.
 
 - [04-taller2: Calculadora de línea de comandos](04-taller2/README.md)
+
+  - Calculadora con cuatro operaciones, manejo de errores y ocho pruebas verificadas.
