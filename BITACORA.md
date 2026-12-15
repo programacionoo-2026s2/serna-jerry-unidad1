@@ -125,3 +125,6 @@ Aprendí a convertir argumentos con strconv.ParseFloat, seleccionar operaciones 
 
 ## 07-taller1 - Creación de libros
 Aprendí a definir structs anidados y crear valores mediante nombres de campo y de forma posicional.
+
+## 07-taller1 - Copia, puntero y anidación
+Comprobé que pasar un struct por copia no modifica el original. Al quitar el símbolo & obtuve un error de compilación porque la función esperaba un puntero. Lo solucioné restaurando el símbolo &.
