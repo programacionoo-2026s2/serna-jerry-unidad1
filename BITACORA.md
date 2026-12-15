@@ -122,3 +122,6 @@ Implementé la validación de argumentos con os.Args y el código de salida 2.
 
 ## 04-taller2 - Calculadora completa
 Aprendí a convertir argumentos con strconv.ParseFloat, seleccionar operaciones mediante switch y controlar errores con códigos de salida. Las ocho pruebas fueron exitosas.
+
+## 07-taller1 - Creación de libros
+Aprendí a definir structs anidados y crear valores mediante nombres de campo y de forma posicional.

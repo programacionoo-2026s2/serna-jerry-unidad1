@@ -47,3 +47,5 @@ El taller 05-taller1 incluye el cálculo de estadísticas, el uso de funciones v
 - [04-taller2: Calculadora de línea de comandos](04-taller2/README.md)
 
   - Calculadora con cuatro operaciones, manejo de errores y ocho pruebas verificadas.
+
+- [07-taller1: Structs, punteros y anidación](07-taller1/README.md)
